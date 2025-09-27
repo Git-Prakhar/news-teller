@@ -1,0 +1,48 @@
+{
+    "source": {
+        "ndtv": {
+            "genre": [
+                "latest"
+            ],
+            "links": {
+                "latest": "https://www.ndtv.com/latest"
+            }
+        },
+        "toi": {
+            "genre": [
+                "latest",
+                "top_latest",
+                "india",
+                "world",
+                "sports",
+                "tech",
+                "business"
+            ],
+            "links": {
+                "latest": "https://timesofindia.indiatimes.com/rssfeedmostrecent.cms",
+                "top_latest": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+                "india": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+                "world": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+                "sports": "https://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
+                "tech": "https://timesofindia.indiatimes.com/rssfeeds/66949542.cms",
+                "business": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms"
+            }
+        }
+    },
+    "language": {
+        "kokoro": ["en", "easy en"],
+        "gtts": ["en", "easy en", "hi"]
+    },
+    "prompt_type": [
+        "simple",
+        "special_friday"
+    ],
+    "voice": {
+        "kokoro": ["af_heart","hf_alpha","af_bella","bf_emma"],
+        "gtts": ["No Custom Voice Available"]
+    },
+    "model": [
+        "gemini-2.5-flash",
+        "gemini-2.5-pro"
+    ]
+}
